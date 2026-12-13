@@ -1,0 +1,19 @@
+Java Backend Developer (Junior)
+
+We are hiring a junior backend developer to build and maintain microservices for our payments platform.
+
+Responsibilities
+- Develop REST services using Java 17 and Spring Boot.
+- Design and query relational databases (PostgreSQL, MySQL).
+- Write unit tests with JUnit and Mockito.
+- Deploy services using Docker and Kubernetes on AWS.
+
+Requirements
+- Strong Java and object-oriented programming skills.
+- Hands-on experience with Spring Boot and REST APIs.
+- Good SQL knowledge.
+- Understanding of microservices and CI/CD pipelines.
+
+Nice to have
+- Kafka or RabbitMQ experience.
+- Experience with Jenkins or GitHub Actions.

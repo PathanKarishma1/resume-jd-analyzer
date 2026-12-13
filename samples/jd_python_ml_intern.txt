@@ -1,0 +1,20 @@
+Python / Machine Learning Intern
+
+We are looking for a motivated fresher to join our data team as a Python / Machine Learning Intern.
+
+Responsibilities
+- Clean and analyse data using Python, Pandas and SQL.
+- Build and evaluate simple machine learning models with scikit-learn.
+- Create small dashboards or apps to share results (Streamlit is a plus).
+- Work with Git and follow code review practices.
+
+Requirements
+- Strong Python fundamentals.
+- Working knowledge of SQL and Pandas.
+- Understanding of basic ML concepts: regression, classification, model evaluation.
+- Familiarity with Git and GitHub.
+
+Nice to have
+- Experience with Docker or cloud platforms (AWS, GCP).
+- Exposure to NLP or deep learning (PyTorch or TensorFlow).
+- Knowledge of REST APIs.

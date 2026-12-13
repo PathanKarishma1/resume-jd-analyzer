@@ -1,0 +1,26 @@
+AARAV SHARMA
+Fresher | Python Developer | aarav.sharma@example.com | Pune, India
+
+EDUCATION
+B.Tech in Computer Science, Savitribai Phule Pune University, 2026 (CGPA 8.1)
+
+SKILLS
+Python, SQL, Pandas, NumPy, Scikit-learn, Git, GitHub, Streamlit, REST APIs, basic Docker
+
+PROJECTS
+Student Marks Predictor
+- Built a linear regression model in Python and scikit-learn to predict exam marks from study hours.
+- Cleaned a 1,200-row dataset with Pandas and plotted results with Matplotlib.
+- Made a simple Streamlit page so classmates could try the model.
+
+Library Management System
+- Created a command-line app in Python with an SQLite database for books and members.
+- Wrote SQL queries for search, issue and return.
+
+INTERNSHIP
+Python Intern, local startup (2 months)
+- Helped automate Excel reports with Python scripts.
+- Fixed small bugs in an internal tool.
+
+CERTIFICATES
+Machine Learning Foundations (Coursera)
