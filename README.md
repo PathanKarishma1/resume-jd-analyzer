@@ -2,7 +2,7 @@
 
 An LLM app that compares a resume with a job description and returns a **match score, matched skills, missing skills, suggestions and stronger bullet points** as structured JSON.
 
-**Live demo:** _add your link here_
+**Live demo:** https://resume-jd-analyzer-mqkenhxfzxmgaaxgiu2uy9.streamlit.app/
 
 ![App screenshot](docs/screenshot.png)
 
